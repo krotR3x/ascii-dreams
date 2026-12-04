@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="240dp"
+    android:viewportWidth="160"
+    android:viewportHeight="240">
+    <path
+        android:fillColor="#050A06"
+        android:pathData="M0,0h160v240h-160z" />
+    <path
+        android:strokeColor="#0F2E1A"
+        android:strokeWidth="1"
+        android:pathData="M12,12h136v216h-136z" />
+    <!-- Stylized ASCII torus silhouette -->
+    <path
+        android:strokeColor="#00FF66"
+        android:strokeWidth="3"
+        android:pathData="M80,74a44,24 0 1,0 0.1,0z" />
+    <path
+        android:strokeColor="#00CC55"
+        android:strokeWidth="2"
+        android:pathData="M80,86a22,10 0 1,0 0.1,0z" />
+    <path
+        android:fillColor="#00FF66"
+        android:pathData="M42,148h76v4h-76zM52,160h56v3h-56zM62,172h36v3h-36z" />
+</vector>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Retro terminal frame -->
+    <path
+        android:strokeColor="#00FF66"
+        android:strokeWidth="2.5"
+        android:pathData="M28,28 L80,28 L80,80 L28,80 Z" />
+    <!-- Terminal prompt ">_" + ASCII ring motif -->
+    <path
+        android:strokeColor="#00FF66"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M37,43 L48,51 L37,59" />
+    <path
+        android:strokeColor="#00FF66"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M53,61 L69,61" />
+    <path
+        android:fillColor="#33FF99"
+        android:pathData="M65,37a3,3 0 1,0 6,0a3,3 0 1,0 -6,0" />
+    <path
+        android:fillColor="#00CC55"
+        android:pathData="M37,69h34v3h-34z" />
+</vector>

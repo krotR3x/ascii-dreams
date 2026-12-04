@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AsciiDreams" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#FF050806</item>
+        <item name="android:statusBarColor">#FF050806</item>
+        <item name="android:navigationBarColor">#FF050806</item>
+    </style>
+</resources>
